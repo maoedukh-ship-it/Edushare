@@ -1,0 +1,6 @@
+{
+  "name": "EduShare",
+  "description": "Knowledge for Everyone — Cambodia's bilingual (Khmer & English) digital document library for educational materials, Cambodian laws, government publications, and professional resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

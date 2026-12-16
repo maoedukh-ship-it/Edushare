@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: "Inter", "Kantumruy Pro", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Kantumruy Pro", system-ui, sans-serif;
+  --font-khmer: "Kantumruy Pro", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F4F7FB;
+  color: #102746;
+  -webkit-font-smoothing: antialiased;
+}
+
+.lang-km {
+  font-family: "Kantumruy Pro", "Inter", system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+.lang-en {
+  font-family: "Inter", "Kantumruy Pro", system-ui, sans-serif;
+}
